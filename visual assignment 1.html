@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Cardiology Music
+Page</title>
+<style>
+    body {
+        background-color: Midnightblue; /*A 
+deep blue color */
+            color :  #ecf0f1;     /* Off-white  color for text */
+        font-family: 'Arial',
+sans-serif; /* Clean and modern font */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        margin: 22px;
+        text-align: center;
+    }
+/*making the vedio box better */
+ #MyVedio.{
+        margin-top: 20px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        border-radius: 10px;
+        overflow: hidden;
+         width: 74%;
+        height: 315px;
+        border: none;
+    /* Closing the style tag correctly */
+</style>
+</head>
+<body>
+<div id=""animate-me">Now Playing: Bella Ciao - Cardiology Study Music</div>
+
+<h1 id="main-header">Studying Cardiology with Bella Ciao</h1>
+<div id="MyVideo">
+<iframe src="https://www.youtube.com/embed/4CI3lhyNKfo" title="Bella Ciao" frameborder="0" allowfullscreen></iframe>
+</div>
+</body>
+<script>
+// Making the header move so i can get animation marks 
+const header = document.getElementById('main-header');
+let angle = 0;
+
+function wiggle() {
+angle += 0.05;
+// This makes the header tilt slightly back and forth
+header.style.transform = `rotate(${Math.sin(angle) * 2}deg)`;
+requestAnimationFrame(wiggle);
+}
+
+wiggle(); // Starts the animation
+</script>
+
+
+
+
+
+
+
+
+
